@@ -1,0 +1,44 @@
+[
+  {
+    "number": 1,
+    "name": "Zorgani Alaaeddine",
+    "group": "G3",
+    "student_id": "222231290718",
+    "email": "zorganialaaeddine@gmail.com"
+  },
+  {
+    "number": 2,
+    "name": "BOUSSENSLA Hadil",
+    "group": "G3",
+    "student_id": "202136002660",
+    "email": "bou123hadil@gmail.com"
+  },
+  {
+    "number": 3,
+    "name": "Talahari Yassine",
+    "group": "G2",
+    "student_id": "222231221812",
+    "email": "yacine.talahari1506@gmail.com"
+  },
+  {
+    "number": 4,
+    "name": "Toulmoutine Merouane",
+    "group": "G2",
+    "student_id": "222231214911",
+    "email": "tmerouane619@gmail.com"
+  },
+  {
+    "number": 5,
+    "name": "Mohamed Abedallah Mesbahi",
+    "group": "G3",
+    "student_id": "222231266218",
+    "email": "muhammadabedalahmesbahi@gmail.com"
+  },
+  {
+    "number": 6,
+    "name": "Nacer Yousfi",
+    "group": "G3",
+    "student_id": "222231483811",
+    "email": "naceryousfi007@gmail.com"
+  }
+]
