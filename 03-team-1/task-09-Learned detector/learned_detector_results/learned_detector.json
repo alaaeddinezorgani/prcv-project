@@ -1,0 +1,97 @@
+{
+  "config": {
+    "epochs": 10,
+    "batch_size": 8,
+    "lr": 0.0002,
+    "weight_decay": 0.0001,
+    "amp": true,
+    "pretrained": true,
+    "window": 64,
+    "target": "phase lin\u00e9aire ED=1 -> ES=0, masqu\u00e9e hors de [ED, ES]",
+    "val_subset": 300,
+    "miss_fill": 20,
+    "time_budget_min": null
+  },
+  "best_epoch": 5,
+  "summary": {
+    "VAL": {
+      "n": 1288,
+      "ED_mean": 5.389883268482491,
+      "ES_mean": 5.557198443579766,
+      "ED_median": 2.0,
+      "ES_median": 2.0,
+      "ED_within2": 0.5279503105590062,
+      "ES_within2": 0.5496894409937888,
+      "ED_within3": 0.6886645962732919,
+      "ES_within3": 0.7003105590062112,
+      "ED_bias": 0.9867704280155642,
+      "ES_bias": 4.685603112840467,
+      "null_ED": 10.702251552795031,
+      "null_ES": 10.639880952380953,
+      "ratio_to_null": 0.512932890347641,
+      "beats_per_video": 3.3330745341614905,
+      "videos_without_beat": 0.002329192546583851,
+      "ms_ED": 105.8147426597105,
+      "ms_ES": 109.26572039340009
+    },
+    "TEST": {
+      "n": 1276,
+      "ED_mean": 5.673228346456693,
+      "ES_mean": 5.987401574803149,
+      "ED_median": 2.0,
+      "ES_median": 2.0,
+      "ED_within2": 0.5188087774294671,
+      "ES_within2": 0.5031347962382445,
+      "ED_within3": 0.677115987460815,
+      "ES_within3": 0.682601880877743,
+      "ED_bias": 1.641732283464567,
+      "ES_bias": 5.393700787401575,
+      "null_ED": 10.981191222570533,
+      "null_ES": 10.839080459770114,
+      "ratio_to_null": 0.5343943508593846,
+      "beats_per_video": 3.3079937304075235,
+      "videos_without_beat": 0.004702194357366771,
+      "ms_ED": 111.18147087100706,
+      "ms_ES": 116.8733305344345
+    }
+  },
+  "signal_comparison": {
+    "signal_csv": "/kaggle/input/datasets/hadilboo/detections-shared-csv/detections_pca1_shared.csv",
+    "summary": {
+      "VAL": {
+        "ED_mean": 9.180544747081711,
+        "ES_mean": 7.9190661478599225,
+        "ED_within3": 0.46040372670807456,
+        "ES_within3": 0.5760869565217391,
+        "beats_per_video": 3.3027950310559007,
+        "videos_without_beat": 0.002329192546583851
+      },
+      "TEST": {
+        "ED_mean": 9.004709576138147,
+        "ES_mean": 7.791208791208791,
+        "ED_within3": 0.48197492163009403,
+        "ES_within3": 0.5862068965517241,
+        "beats_per_video": 3.2750783699059562,
+        "videos_without_beat": 0.001567398119122257
+      }
+    },
+    "paired": {
+      "VAL": {
+        "mean_diff": -3.076264591439689,
+        "ci95": [
+          -3.533531128404669,
+          -2.603501945525292
+        ]
+      },
+      "TEST": {
+        "mean_diff": -2.548463356973995,
+        "ci95": [
+          -3.0284278959810873,
+          -2.0713159968479116
+        ]
+      }
+    }
+  },
+  "n_detections": 8514,
+  "smoke": false
+}
