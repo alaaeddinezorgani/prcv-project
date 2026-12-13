@@ -1,2 +1,0 @@
-the output results :
-https://huggingface.co/datasets/HadilBoussensla/results_echonet_r3d18_k400_v1
