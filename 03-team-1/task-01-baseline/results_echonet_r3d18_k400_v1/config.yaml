@@ -1,0 +1,18 @@
+run_name: echonet_r3d18_k400_v1
+pretrained: true
+epochs: 45
+batch_size: 20
+lr: 0.0001
+momentum: 0.9
+weight_decay: 0.0001
+scheduler: StepLR
+step_size: 15
+gamma: 0.1
+amp: true
+seed: 42
+clip_len: 16
+stride: 4
+n_eval_clips: 10
+fc_bias_init: mean EF du TRAIN
+selection_criterion: val_mae (moyenne des clips)
+time_budget_min: null
